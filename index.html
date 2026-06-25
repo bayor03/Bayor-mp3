@@ -1,0 +1,69 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bayor 🎵</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="player-container">
+        <div class="player-header">
+            <h1>🎵 Bayor</h1>
+            <p class="subtitle">Your personal music companion</p>
+        </div>
+
+        <!-- Album Art / Now Playing -->
+        <div class="album-art" id="albumArt">
+            <div class="art-placeholder">🎵</div>
+        </div>
+
+        <!-- Song Info -->
+        <div class="song-info">
+            <h2 id="songTitle">No song loaded</h2>
+            <p id="songArtist">Add your MP3 files</p>
+        </div>
+
+        <!-- Progress Bar -->
+        <div class="progress-container">
+            <span class="time" id="currentTime">0:00</span>
+            <div class="progress-bar" id="progressBar">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+            <span class="time" id="totalTime">0:00</span>
+        </div>
+
+        <!-- Controls -->
+        <div class="controls">
+            <button class="control-btn" id="prevBtn" title="Previous">⏮</button>
+            <button class="control-btn play-btn" id="playBtn" title="Play/Pause">▶</button>
+            <button class="control-btn" id="nextBtn" title="Next">⏭</button>
+        </div>
+
+        <!-- Volume Control -->
+        <div class="volume-container">
+            <span class="volume-icon">🔊</span>
+            <input type="range" id="volumeSlider" min="0" max="100" value="80" />
+            <span class="volume-icon" id="volumeDisplay">80%</span>
+        </div>
+
+        <!-- Playlist -->
+        <div class="playlist-container">
+            <h3>📋 Playlist</h3>
+            <ul id="playlist">
+                <li class="playlist-empty">Add MP3 files using the button below</li>
+            </ul>
+            <button class="add-btn" id="addBtn">➕ Add MP3 Files</button>
+            <input type="file" id="fileInput" accept=".mp3" multiple style="display: none;" />
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <p>🌸 Made with love · Bayor Edition</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
